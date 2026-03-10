@@ -1,0 +1,189 @@
+     <!DOCTYPE html>
+<html lang="de">
+<head>
+    <style>
+        /* Der Banner-Container */
+        .gold-banner {
+            width: 100%;
+            height: 450px; /* Höhe des Banners */
+            background-image: url('DEIN_BANNER_BILD.jpg'); /* Hier dein Bild-Dateinamen einfügen */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center; /* Vertikal zentriert */
+            position: relative;
+            overflow: hidden;
+            font-family: 'Georgia', serif; /* Eine edle Serif-Schrift */
+        }
+
+        /* Positionierung nach dem Goldenen Schnitt (ca. 38% vom linken Rand) */
+        .banner-content {
+            margin-left: 10%; /* Ein wenig Abstand vom Rand */
+            max-width: 50%;   /* Der Text nimmt nicht die ganze Breite ein */
+            color: #ffffff;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7); /* Erhöht die Lesbarkeit extrem */
+        }
+
+        .banner-content h1 {
+            font-size: 48px;
+            margin: 0;
+            color: #d4af37; /* Ein schöner Goldton für die Überschrift */
+            letter-spacing: 1px;
+        }
+
+        .banner-content p {
+            font-size: 20px;
+            font-style: italic;
+            margin-top: 10px;
+            color: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="gold-banner">
+        <div class="banner-content">
+            <h1>Der GOldene SchniTT</h1>
+            <p>Die göttliche Proportion in Kunst und Natur.</p>
+        </div>
+    </header>
+
+</body>
+</html>
+
+    
+  <style>
+    h1 {
+      font-family: "Times New Roman", Times, serif;
+    }
+  </style>
+
+    
+
+    <style>
+        body {
+            background-color: rgb(30, 30, 30); /* Dunkles Anthrazit */
+        }
+    </style>
+
+    <div class="gallery-container">
+        <div class="gallery-item"><img src="Bilder/Galerie/Go8.png" alt="Beschreibung 1"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO7.jpg" alt="Beschreibung 2"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/Go9.jpg" alt="Beschreibung 3"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO11.jpg" alt="Beschreibung 4"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO12.jpg" alt="Beschreibung 5"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO14.jpg" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO13.png" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO16.jpg" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO15.jpg" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO10.png" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO17.jpg" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO18.png" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO19.jpg" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO20.jpg" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO21.jpg" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO22.jpg" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO23.jpg" alt="Beschreibung 6"></div>
+        <div class="gallery-item"><img src="Bilder/Galerie/GO24.jpg" alt="Beschreibung 6"></div>
+    </div>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        
+        /* Der Container wird zum Raster */
+        .gallery-container {
+            display: grid;
+            /* Erstellt Spalten, die sich automatisch anpassen (mind. 250px breit) */
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-gap: 15px; /* Abstand zwischen den Bildern */
+            padding: 20px;
+        }
+    
+        /* Styling für die einzelnen Bilder */
+        .gallery-item img {
+            width: 100%;       /* Bild füllt die Spaltenbreite aus */
+            height: 200px;     /* Feste Höhe für Gleichmäßigkeit */
+            object-fit: cover; /* Schneidet das Bild passend zu, ohne es zu verzerren */
+            border-radius: 8px; /* Leicht abgerundete Ecken */
+            transition: transform 0.3s ease; /* Animation für den Hover-Effekt */
+        }
+    
+        /* Kleiner Zoom-Effekt beim Drüberfahren */
+        .gallery-item img:hover {
+            transform: scale(1.05);
+            cursor: pointer;
+        }
+
+/* css Display */ 
+/* Die kleinen Vorschaubilder */
+.thumb {
+    width: 200px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.thumb:hover { opacity: 0.7; }
+
+/* Das schwarze Hintergrund-Fenster */
+.modal-overlay {
+    display: none; /* WICHTIG: Zuerst unsichtbar */
+    position: fixed;
+    z-index: 999; /* Ganz nach vorne */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.85); /* Schwarz mit Durchsichtigkeit */
+    text-align: center;
+}
+
+/* Das große Bild im Fenster */
+.modal-content {
+    margin-top: 5%;
+    max-width: 80%;
+    max-height: 80%;
+    border: 5px solid white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* Der Schließen-Knopf (X) */
+.close-button {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 50px;
+    cursor: pointer;
+}
+
+    </style>
+
+   
+
+    
+</head>
+<body>
+
+    <script>
+        // Funktion zum Öffnen
+        function openModal(imageSrc) {
+            // 1. Das große Fenster finden und anzeigen
+            document.getElementById("myModal").style.display = "block";
+            // 2. Dem Bild im Fenster die Adresse des geklickten Bildes geben
+            document.getElementById("fullImage").src = imageSrc;
+        }
+    
+        // Funktion zum Schließen
+        function closeModal() {
+            document.getElementById("myModal").style.display = "none";
+        }
+    </script>
+   
+   
+</body>
+
+</html>

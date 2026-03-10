@@ -1,0 +1,81 @@
+
+.hero-banner {
+  width: 100%;             /* Füllt die gesamte Breite aus */
+  height: 100vh;            /* Höhe: 60% der Bildschirmhöhe (anpassbar) */
+  
+  /* Bild einbinden */
+  background-image: url('Bilder/Titelbild\ 7.png'); 
+  
+  /* Das Bild perfekt einpassen */
+  background-size: cover;      /* Bild wird nicht verzerrt, füllt alles aus */
+  background-position: center; /* Das Zentrum des Bildes bleibt sichtbar */
+  background-repeat: no-repeat;
+}
+
+/* WICHTIG: Standard-Ränder vom Browser entfernen */
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+#Navigation
+
+/* Ränder der Seite entfernen */
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+.hero {
+  position: relative;      /* WICHTIG: Erlaubt uns, die Nav unten zu fixieren */
+  width: 100%;
+  height: 100vh;           /* Das Bild füllt den ganzen Bildschirm */
+  
+  /* Dein Bild einbinden */
+  background-image: url('dein-bildname.jpg');
+  background-size: cover;      /* Bild füllt alles aus ohne Verzerrung */
+  background-position: center; /* Bildmitte bleibt im Fokus */
+  background-repeat: no-repeat;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;     /* Zentriert den Text in der Mitte */
+}
+
+#Position der Navigation
+.hero-nav {
+  position: absolute;      /* Löst die Nav aus dem Fluss und macht sie frei beweglich */
+  bottom: 1;               /* Klebt sie ganz nach unten im Bild */
+  left: 0;
+  width: 100%;             /* Nutzt die volle Breite */
+  background: rgba(0, 0, 0, 0.4); /* Ein dezenter Schatten für bessere Lesbarkeit */
+  padding: 20px 0;         /* Etwas Platz nach oben und unten */
+}
+
+.hero-nav ul {
+  display: flex;           /* Das macht die Liste HORIZONTAL */
+  justify-content: center; /* Zentriert die Links in der Mitte */
+  list-style: none;        /* Entfernt die Aufzählungspunkte */
+  margin: 0;
+  padding: 0;
+  gap: 50px;               /* Abstand zwischen den Wörtern */
+}
+
+.hero-nav a {
+  color: white;
+  text-decoration: none;   /* Entfernt den Unterstrich */
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: color 0.3s;
+}
+
+.hero-nav a:hover {
+  color: #d4af37;          /* Ein schöner Goldton beim Drüberfahren */
+}
+
+
+
+
+

@@ -1,0 +1,21 @@
+h1 {
+    color: #D4AF37; /* Ein klassisches "Metallic Gold" */
+    font-family: 'Georgia', serif; /* Wirkt sehr edel passend zum Thema */
+}
+
+#Fließtext
+
+p {
+    color: #e0e0e0; /* Ein helles Grau, das edler wirkt als Reinweiß */
+    line-height: 1.6; /* Erhöht den Zeilenabstand für bessere Lesbarkeit */
+    font-family: 'Arial', sans-serif;
+}
+
+p {
+    font-size: 18px; /* Standardgröße in Pixeln */
+    line-height: 1.6; /* Tipp: Ein größerer Zeilenabstand macht den Text lesbarer */
+}
+
+h1 {
+    font-size: 3rem; /* "rem" ist eine flexible Größe, ideal für Überschriften */
+}
